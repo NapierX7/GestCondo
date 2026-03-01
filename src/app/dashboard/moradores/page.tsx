@@ -9,7 +9,7 @@ export default function MoradoresPage() {
         <h1 className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
           Moradores
         </h1>
-        <p className="text-muted-foreground text-slate-600 dark:text-slate-400 font-medium">
+        <p className="text-muted-foreground text-slate-700 dark:text-slate-300 font-medium">
           Gerencie o cadastro de moradores e unidades.
         </p>
       </div>
@@ -30,7 +30,7 @@ export default function MoradoresPage() {
             </CardHeader>
             <CardContent>
               <div className="text-xl font-bold text-slate-900 dark:text-white">{morador.split('(')[0].trim()}</div>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-2 font-medium">
+              <p className="text-xs text-slate-700 dark:text-slate-300 mt-2 font-medium">
                 Apto {morador.split('(')[1].replace(')', '')}
               </p>
             </CardContent>

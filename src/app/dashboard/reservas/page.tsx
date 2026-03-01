@@ -8,7 +8,7 @@ export default function ReservasPage() {
         <h1 className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
           Reservas
         </h1>
-        <p className="text-muted-foreground text-slate-600 dark:text-slate-400 font-medium">
+        <p className="text-muted-foreground text-slate-700 dark:text-slate-300 font-medium">
           Agende e gerencie reservas de áreas comuns.
         </p>
       </div>
@@ -25,7 +25,7 @@ export default function ReservasPage() {
             </CardHeader>
             <CardContent>
               <div className="text-xl font-bold text-slate-900 dark:text-white">{area}</div>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-2 font-medium">
+              <p className="text-xs text-slate-700 dark:text-slate-300 mt-2 font-medium">
                 Disponível para hoje
               </p>
             </CardContent>
