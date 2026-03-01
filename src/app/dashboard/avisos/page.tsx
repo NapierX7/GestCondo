@@ -8,7 +8,7 @@ export default function AvisosPage() {
         <h1 className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
           Avisos
         </h1>
-        <p className="text-muted-foreground text-slate-700 dark:text-slate-300 font-medium">
+        <p className="text-slate-900 dark:text-white font-semibold text-lg">
           Mural de avisos importantes para o condomínio.
         </p>
       </div>
@@ -23,10 +23,10 @@ export default function AvisosPage() {
             </CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-slate-900 dark:text-white font-medium">
+            <p className="text-slate-950 dark:text-white font-bold text-base">
               Prezados moradores, informamos que o elevador social passará por manutenção preventiva nesta sexta-feira (27/10), das 09h às 14h. Por favor, utilizem o elevador de serviço.
             </p>
-            <p className="text-xs text-slate-700 dark:text-slate-300 mt-4 font-semibold">
+            <p className="text-sm text-slate-800 dark:text-slate-200 mt-4 font-bold">
               Postado em 25 de Outubro às 08:00
             </p>
           </CardContent>
@@ -40,10 +40,10 @@ export default function AvisosPage() {
             </CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-slate-900 dark:text-white font-medium">
+            <p className="text-slate-950 dark:text-white font-bold text-base">
               Lembramos a todos que a coleta seletiva ocorre todas as terças e quintas. Por favor, deixem os resíduos devidamente separados na área de serviço até as 08h.
             </p>
-            <p className="text-xs text-slate-700 dark:text-slate-300 mt-4 font-semibold">
+            <p className="text-sm text-slate-800 dark:text-slate-200 mt-4 font-bold">
               Postado em 20 de Outubro às 10:30
             </p>
           </CardContent>

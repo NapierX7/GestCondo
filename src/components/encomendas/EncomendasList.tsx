@@ -102,15 +102,15 @@ export default function EncomendasList() {
                   <Package className={`h-6 w-6 ${enc.status === 'entregue' ? 'text-green-800 dark:text-green-400' : 'text-blue-700 dark:text-blue-400'}`} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 dark:text-white text-lg">{enc.descricao}</h3>
-                  <p className="text-sm text-slate-700 dark:text-slate-300 font-bold">
+                  <h3 className="font-bold text-slate-950 dark:text-white text-lg">{enc.descricao}</h3>
+                  <p className="text-sm text-slate-800 dark:text-slate-200 font-bold">
                     {enc.morador} - Apto {enc.apto}
                   </p>
-                  <p className="text-xs text-slate-600 dark:text-slate-400 mt-1 font-semibold">
+                  <p className="text-xs text-slate-700 dark:text-slate-300 mt-1 font-bold">
                     Chegou em: {formatDate(enc.dataChegada)}
                   </p>
                   {enc.status === 'entregue' && enc.dataRetirada && (
-                    <p className="text-xs text-green-800 dark:text-green-300 font-bold mt-1 bg-green-100 dark:bg-green-900/30 px-2 py-1 rounded-full inline-block border border-green-200 dark:border-green-800">
+                    <p className="text-xs text-green-900 dark:text-green-200 font-bold mt-1 bg-green-100 dark:bg-green-900/30 px-2 py-1 rounded-full inline-block border border-green-300 dark:border-green-700">
                       Retirado em: {formatDate(enc.dataRetirada)}
                     </p>
                   )}
@@ -141,23 +141,23 @@ export default function EncomendasList() {
       {/* Modal de QR Code (Simulado) */}
       {selectedEncomenda && (
         <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 p-4 animate-in fade-in duration-200">
-          <div className="bg-white rounded-xl p-8 max-w-sm w-full shadow-2xl border border-slate-100 scale-100 animate-in zoom-in-95 duration-200">
+          <div className="bg-white rounded-xl p-8 max-w-sm w-full shadow-2xl border-2 border-slate-200 dark:border-slate-700 scale-100 animate-in zoom-in-95 duration-200 dark:bg-slate-900">
             <div className="text-center space-y-6">
               <div>
-                <h3 className="text-2xl font-bold text-slate-800">Código de Retirada</h3>
-                <p className="text-sm text-slate-500 mt-2">Apresente este código na portaria</p>
+                <h3 className="text-2xl font-extrabold text-slate-950 dark:text-white">Código de Retirada</h3>
+                <p className="text-base font-bold text-slate-700 dark:text-slate-300 mt-2">Apresente este código na portaria</p>
               </div>
               
-              <div className="flex justify-center p-6 bg-white rounded-xl border-2 border-slate-100 shadow-inner">
+              <div className="flex justify-center p-6 bg-white rounded-xl border-4 border-slate-200 dark:border-slate-700 shadow-inner">
                 <QRCodeSVG value={selectedEncomenda.qrCodeHash} size={200} />
               </div>
               
-              <div className="bg-slate-50 p-4 rounded-lg text-left text-sm border border-slate-100">
-                <p className="mb-2"><strong className="text-slate-700">Item:</strong> <span className="text-slate-600">{selectedEncomenda.descricao}</span></p>
-                <p><strong className="text-slate-700">Destinatário:</strong> <span className="text-slate-600">{selectedEncomenda.morador}</span></p>
+              <div className="bg-slate-100 dark:bg-slate-800 p-4 rounded-lg text-left text-sm border-2 border-slate-200 dark:border-slate-700">
+                <p className="mb-2"><strong className="text-slate-900 dark:text-white text-base">Item:</strong> <span className="text-slate-800 dark:text-slate-200 font-bold ml-1 text-base">{selectedEncomenda.descricao}</span></p>
+                <p><strong className="text-slate-900 dark:text-white text-base">Destinatário:</strong> <span className="text-slate-800 dark:text-slate-200 font-bold ml-1 text-base">{selectedEncomenda.morador}</span></p>
               </div>
 
-              <Button className="w-full bg-slate-900 hover:bg-slate-800 text-white h-12 text-lg" onClick={() => setSelectedEncomenda(null)}>
+              <Button className="w-full bg-slate-950 hover:bg-slate-800 text-white font-bold h-12 text-lg dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200" onClick={() => setSelectedEncomenda(null)}>
                 Fechar
               </Button>
             </div>
